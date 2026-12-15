@@ -1,0 +1,18 @@
+{
+  "bevat_wedstrijddata": false,
+  "edges": 24,
+  "fabric_author": "pls1ad4s4mkw63nvis3evsyranwgjq7m75mfhq",
+  "fabric_pub": "020b7efad0636b9643f46b5c42e2e29fd2f7b9f4a667e4416a0730caf70eab80dc",
+  "findings": 12,
+  "judgements": 12,
+  "name": "casmi26-bevindingen",
+  "per_status": {
+    "afgeleid": 2,
+    "claim": 1,
+    "meting": 8,
+    "voorstel": 1
+  },
+  "records": 17,
+  "records_root": "53e0eaf612b18c1046547258d8b8d2937c92fc582264a1cb33f8b3780df54679",
+  "snapshot": "2026-12-15T13:03:24Z"
+}
